@@ -1,0 +1,257 @@
+{
+  "note": "海外电台直播流清单，版权归各原电台所有；main.lua 内嵌同一份数据。",
+  "stations": [
+    {
+      "cc": "US",
+      "country": "United States",
+      "name": "Classic Vinyl HD",
+      "url": "https://icecast.walmradio.com:8443/classic"
+    },
+    {
+      "cc": "US",
+      "country": "United States",
+      "name": "SomaFM Groove Salad",
+      "url": "https://ice6.somafm.com/groovesalad-128-mp3"
+    },
+    {
+      "cc": "US",
+      "country": "United States",
+      "name": "SomaFM Secret Agent",
+      "url": "https://ice6.somafm.com/secretagent-128-mp3"
+    },
+    {
+      "cc": "US",
+      "country": "United States",
+      "name": "MSNBC",
+      "url": "https://tunein.cdnstream1.com/3511_96.mp3"
+    },
+    {
+      "cc": "US",
+      "country": "United States",
+      "name": "NPR News",
+      "url": "https://npr-ice.streamguys1.com/live.mp3"
+    },
+    {
+      "cc": "US",
+      "country": "United States",
+      "name": "KEXP Seattle",
+      "url": "https://kexp-mp3-128.streamguys1.com/kexp128.mp3"
+    },
+    {
+      "cc": "GB",
+      "country": "United Kingdom",
+      "name": "Heart 80s",
+      "url": "https://media-ssl.musicradio.com/Heart80sMP3"
+    },
+    {
+      "cc": "GB",
+      "country": "United Kingdom",
+      "name": "Heart 90s",
+      "url": "https://media-ssl.musicradio.com/Heart90sMP3"
+    },
+    {
+      "cc": "GB",
+      "country": "United Kingdom",
+      "name": "Gold UK",
+      "url": "https://media-ssl.musicradio.com/GoldMP3"
+    },
+    {
+      "cc": "GB",
+      "country": "United Kingdom",
+      "name": "Smooth Chill",
+      "url": "https://media-ssl.musicradio.com/ChillMP3"
+    },
+    {
+      "cc": "GB",
+      "country": "United Kingdom",
+      "name": "Heart Dance",
+      "url": "https://media-ssl.musicradio.com/HeartDanceMP3"
+    },
+    {
+      "cc": "GB",
+      "country": "United Kingdom",
+      "name": "NME 1",
+      "url": "https://listen-msmn.sharp-stream.com/nme1.mp3"
+    },
+    {
+      "cc": "DE",
+      "country": "Germany",
+      "name": "Deutschlandfunk",
+      "url": "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3?aggregator=web"
+    },
+    {
+      "cc": "DE",
+      "country": "Germany",
+      "name": "1LIVE",
+      "url": "https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3"
+    },
+    {
+      "cc": "DE",
+      "country": "Germany",
+      "name": "Oldie Antenne",
+      "url": "https://s1-webradio.oldie-antenne.de/oldie-antenne?aw_0_1st.playerid=OldieAntenneWebPlayer"
+    },
+    {
+      "cc": "DE",
+      "country": "Germany",
+      "name": "MANGORADIO",
+      "url": "https://mangoradio.stream.laut.fm/mangoradio"
+    },
+    {
+      "cc": "FR",
+      "country": "France",
+      "name": "RMC Info Talk Sport",
+      "url": "https://audio.bfmtv.com/rmcradio_128.mp3"
+    },
+    {
+      "cc": "FR",
+      "country": "France",
+      "name": "NRJ Paris",
+      "url": "https://streaming.nrjaudio.fm/ou5k6tirv93h"
+    },
+    {
+      "cc": "FR",
+      "country": "France",
+      "name": "Radio Classique",
+      "url": "https://radioclassique.ice.infomaniak.ch/radioclassique-high.mp3"
+    },
+    {
+      "cc": "FR",
+      "country": "France",
+      "name": "Cherie FM",
+      "url": "https://cdnradio.streamakaci.com/cheriefm1.mp3"
+    },
+    {
+      "cc": "JP",
+      "country": "Japan",
+      "name": "Retro-Ko Radio",
+      "url": "https://radio.retroko.com/listen/retroko/radio.mp3"
+    },
+    {
+      "cc": "JP",
+      "country": "Japan",
+      "name": "Gensokyo Radio",
+      "url": "https://stream.gensokyoradio.net/3"
+    },
+    {
+      "cc": "JP",
+      "country": "Japan",
+      "name": "J-Pop Sakura",
+      "url": "https://quincy.torontocast.com:2070/stream.mp3"
+    },
+    {
+      "cc": "JP",
+      "country": "Japan",
+      "name": "Miku Radio",
+      "url": "https://miku.fm/listen/miku/mp3-320"
+    },
+    {
+      "cc": "KR",
+      "country": "South Korea",
+      "name": "Big B Radio Kpop",
+      "url": "https://antares.dribbcast.com/proxy/kpop?mp=/s"
+    },
+    {
+      "cc": "KR",
+      "country": "South Korea",
+      "name": "Maestro Radio Korea",
+      "url": "https://radio.themaestroradio.com/listen/maestro_korea/radio.mp3"
+    },
+    {
+      "cc": "CA",
+      "country": "Canada",
+      "name": "Reggae Chill Cafe",
+      "url": "https://maggie.torontocast.com:2020/stream/reggaechillcafe"
+    },
+    {
+      "cc": "CA",
+      "country": "Canada",
+      "name": "RdMix Classic Rock",
+      "url": "https://cast1.torontocast.com:4610/stream"
+    },
+    {
+      "cc": "CA",
+      "country": "Canada",
+      "name": "100% Acid Jazz",
+      "url": "https://mpc1.mediacp.eu:8356/stream"
+    },
+    {
+      "cc": "AU",
+      "country": "Australia",
+      "name": "Nightride FM Chillsynth",
+      "url": "https://stream.nightride.fm/chillsynth.mp3"
+    },
+    {
+      "cc": "AU",
+      "country": "Australia",
+      "name": "CNN International",
+      "url": "https://tunein.cdnstream1.com/2868_96.mp3"
+    },
+    {
+      "cc": "IT",
+      "country": "Italy",
+      "name": "Virgin Radio Italy",
+      "url": "https://icy.unitedradio.it/Virgin.mp3"
+    },
+    {
+      "cc": "IT",
+      "country": "Italy",
+      "name": "Radio 105",
+      "url": "https://icecast.unitedradio.it/Radio105.mp3"
+    },
+    {
+      "cc": "IT",
+      "country": "Italy",
+      "name": "Lattemiele",
+      "url": "https://sr15.inmystream.it:8000/stream"
+    },
+    {
+      "cc": "ES",
+      "country": "Spain",
+      "name": "RAC 1",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_MES_1.mp3"
+    },
+    {
+      "cc": "ES",
+      "country": "Spain",
+      "name": "80 Exitos",
+      "url": "https://80sexitos.stream.laut.fm/80sexitos"
+    },
+    {
+      "cc": "NL",
+      "country": "Netherlands",
+      "name": "BNR Nieuwsradio",
+      "url": "https://stream.bnr.nl/bnr_mp3_128_20"
+    },
+    {
+      "cc": "NL",
+      "country": "Netherlands",
+      "name": "Intense Radio",
+      "url": "https://secure.live-streams.nl/main"
+    },
+    {
+      "cc": "SE",
+      "country": "Sweden",
+      "name": "Mix Megapol",
+      "url": "https://live-bauerse-fm.sharp-stream.com/mixmegapol_instream_se_mp3"
+    },
+    {
+      "cc": "SG",
+      "country": "Singapore",
+      "name": "Kiss 92",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KISS_92_SC"
+    },
+    {
+      "cc": "SG",
+      "country": "Singapore",
+      "name": "Power 98 Love Songs",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/POWER98_LOVESONGS.mp3"
+    },
+    {
+      "cc": "BR",
+      "country": "Brazil",
+      "name": "Smooth Jazz Lounge",
+      "url": "https://radio4.vip-radios.fm:18060/stream-128kmp3-SmoothJazzLounge"
+    }
+  ]
+}
